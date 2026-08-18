@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Maa ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            overflow: hidden;
+        }
+
+        .page {
+            width: 100%;
+            height: 100vh;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .page.active {
+            display: flex;
+        }
+
+        /* FIRST PAGE */
+        #page1 {
+            background: linear-gradient(135deg, #ff758c, #ff7eb3, #ffb199);
+            color: white;
+            position: relative;
+        }
+
+        .birthday-container {
+            z-index: 2;
+        }
+
+        .birthday-container h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+            animation: heartbeat 1.5s infinite;
+        }
+
+        .birthday-container p {
+            font-size: 22px;
+            margin-bottom: 35px;
+        }
+
+        button {
+            border: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            font-size: 18px;
+            cursor: pointer;
+            background: white;
+            color: #ff4f81;
+            font-weight: bold;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 30px;
+            animation: float 5s infinite ease-in-out;
+            opacity: 0.8;
+        }
+
+        .heart:nth-child(1) {
+            left: 10%;
+            top: 20%;
+        }
+
+        .heart:nth-child(2) {
+            right: 15%;
+            top: 25%;
+            animation-delay: 1s;
+        }
+
+        .heart:nth-child(3) {
+            left: 20%;
+            bottom: 15%;
+            animation-delay: 2s;
+        }
+
+        .heart:nth-child(4) {
+            right: 20%;
+            bottom: 20%;
+            animation-delay: 3s;
+        }
+
+        /* SECOND PAGE */
+        #page2 {
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+        }
+
+        .message-box {
+            max-width: 750px;
+            background: rgba(255,255,255,0.9);
+            padding: 45px;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .message-box h2 {
+            font-size: 40px;
+            color: #e84393;
+            margin-bottom: 25px;
+        }
+
+        .message-box p {
+            font-size: 19px;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 30px;
+        }
+
+        /* FINAL PAGE */
+        #page3 {
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            flex-direction: column;
+        }
+
+        .photo-container {
+            max-width: 500px;
+        }
+
+        .photo-container img {
+            width: 100%;
+            max-height: 60vh;
+            object-fit: contain;
+            border-radius: 25px;
+            border: 8px solid white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        .final-text {
+            margin-top: 25px;
+            font-size: 40px;
+            color: #d6336c;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+        }
+
+        .small-text {
+            margin-top: 10px;
+            font-size: 18px;
+            color: #555;
+        }
+
+        @keyframes heartbeat {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-30px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+
+            .birthday-container h1 {
+                font-size: 40px;
+            }
+
+            .birthday-container p {
+                font-size: 18px;
+            }
+
+            .message-box {
+                padding: 25px;
+            }
+
+            .message-box h2 {
+                font-size: 30px;
+            }
+
+            .message-box p {
+                font-size: 16px;
+            }
+
+            .final-text {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PAGE 1 -->
+    <section id="page1" class="page active">
+
+        <div class="heart">❤️</div>
+        <div class="heart">💖</div>
+        <div class="heart">💕</div>
+        <div class="heart">💗</div>
+
+        <div class="birthday-container">
+            <h1>Happiest Bday Maa ❤️</h1>
+
+            <p>
+                Today is all about you... ✨
+            </p>
+
+            <button onclick="showPage('page2')">
+                Click Me 💝
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 2 -->
+    <section id="page2" class="page">
+
+        <div class="message-box">
+
+            <h2>To My Sister ❤️</h2>
+
+            <p>
+                Having a sister like you is one of the best things in my life.
+                We may fight over silly things, annoy each other,
+                and sometimes argue for absolutely no reason 😂,
+                but at the end of the day, you will always be someone
+                very special to me.
+                <br><br>
+
+                From childhood memories to all the moments we share now,
+                every memory with you is something I will always keep close
+                to my heart.
+                <br><br>
+
+                As your brother, I may not always say it,
+                but I am really lucky to have you as my sister.
+                I will always be there for you, no matter what.
+                ❤️
+            </p>
+
+            <button onclick="showPage('page3')">
+                Continue 💕
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 3 -->
+    <section id="page3" class="page">
+
+        <div class="photo-container">
+
+            <!-- Replace us.jpg with your photo name -->
+            <img src="sister.jpg.jpeg" alt="Brother and Sister">
+
+        </div>
+
+        <div class="final-text">
+            Thanks for everything maa ❤️
+        </div>
+
+        <div class="small-text">
+            Happy Birthday once again! 🎂✨
+        </div>
+
+    </section>
+
+
+    <script>
+
+        function showPage(pageId) {
+
+            // Hide all pages
+            const pages = document.querySelectorAll(".page");
+
+            pages.forEach(page => {
+                page.classList.remove("active");
+            });
+
+            // Show selected page
+            document.getElementById(pageId).classList.add("active");
+        }
+
+    </script>
+
+</body>
+</html>
